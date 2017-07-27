@@ -1,0 +1,2 @@
+¿Que es dumpeo?
+Dumpeo es Una copia de seguridad volcada al ordenador para crear una imagen/archivos (.nds) del juego en el ordenador. Dicho en lió: es tomar un juego y pasarlo a la computadora en formato que pueda ser leído por emulador/flashcard (Vulgarmente conocido como tarjetas pirata).
