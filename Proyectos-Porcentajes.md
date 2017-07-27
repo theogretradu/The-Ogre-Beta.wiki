@@ -8,3 +8,4 @@
 * Historia extendida: ???
 * Dialogo NPCs: ???
 * Demo IE Go 100%
+* Target/Objetivo: 2%
