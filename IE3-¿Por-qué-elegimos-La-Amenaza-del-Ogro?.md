@@ -2,7 +2,7 @@ Como sabrán, este juego cuenta con tres ediciones…
 1. Inazuma Eleven 3: Rayo Celeste.
 1. Inazuma Eleven 3: Fuego Explosivo.
 1. Inazuma Eleven 3: ¡La Amenaza del Ogro!
-Siendo el Inazuma Eleven 3 el único juego de la franquicia en contar con tres ediciones.
+* Siendo el Inazuma Eleven 3 el único juego de la franquicia en contar con tres ediciones.
 * Entonces, ¿por qué elegimos la edición de ¡La Amenaza del Ogro! en lugar de Rayo Celeste o Fuego Explosivo?
 * Ya hace un tiempo, casi un año; en los inicios del grupo The Ogre Traduction, se publicó la pregunta a los seguidores de cuál de las tres ediciones del juego querían que trabajáramos.
 * Todos los que respondieron votaron por la edición ¡La Amenaza del Ogro!
